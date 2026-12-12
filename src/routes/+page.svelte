@@ -64,6 +64,15 @@
 				<span class="icon-[ant-design--linkedin-filled]"></span>
 			</a>
 
+			<a
+				target="_blank"
+				aria-label="resume pdf"
+				href="https://cglavin50.github.io/resume/cooper_glavin_resume.pdf"
+				class="transition-transform duration-300 hover:scale-110"
+			>
+				<span class="icon-[ant-design--file-pdf-filled]"></span>
+			</a>
+
 			<button
 				class="transition-transform duration-300 hover:scale-110"
 				aria-label="toggle contrast mode"
