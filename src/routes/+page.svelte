@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import PortraitCard from '$lib/components/PortraitCard.svelte';
+	import PortraitCard from '#lib/components/PortraitCard.svelte';
 
 	type Theme = 'light' | 'dark';
 

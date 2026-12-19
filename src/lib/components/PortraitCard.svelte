@@ -10,7 +10,7 @@
 	<div class="flip-card">
 		<div class="face face-front">
 			<enhanced:img
-				src="$lib/assets/cooper-apt-portrait.webp"
+				src="#lib/assets/cooper-apt-portrait.webp"
 				alt="portrait of me"
 				fetchpriority="high"
 				class="h-full w-full rounded-xl border-6 border-accent object-cover"
@@ -18,7 +18,7 @@
 		</div>
 		<div class="face face-back">
 			<enhanced:img
-				src="$lib/assets/cooper-stair.webp"
+				src="#lib/assets/cooper-stair.webp"
 				alt="portrait of me"
 				fetchpriority="low"
 				class="h-full w-full rounded-xl border-6 border-accent object-cover"
