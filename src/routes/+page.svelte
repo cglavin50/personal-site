@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import IconLink from '#lib/components/IconLink.svelte';
 	import PortraitCard from '#lib/components/PortraitCard.svelte';
 
 	type Theme = 'light' | 'dark';
@@ -46,50 +47,29 @@
 		</p>
 
 		<div class="flex gap-4">
-			<a
-				target="_blank"
-				aria-label="github link"
-				href="https://github.com/cglavin50"
-				class="transition-transform duration-300 hover:scale-110"
-			>
+			<IconLink href="https://github.com/cglavin50" label="github link">
 				<span class="icon-[ant-design--github-filled]"></span>
-			</a>
+			</IconLink>
 
-			<a
-				target="_blank"
-				aria-label="linkedin link"
-				href="https://www.linkedin.com/in/cooper-glavin-5852351aa/"
-				class="transition-transform duration-300 hover:scale-110"
-			>
+			<IconLink href="https://www.linkedin.com/in/cooper-glavin-5852351aa/" label="linkedin link">
 				<span class="icon-[ant-design--linkedin-filled]"></span>
-			</a>
+			</IconLink>
 
-			<a
-				target="_blank"
-				aria-label="resume pdf"
+			<IconLink
 				href="https://cglavin50.github.io/resume/cooper_glavin_resume.pdf"
-				class="transition-transform duration-300 hover:scale-110"
+				label="resume pdf"
 			>
 				<span class="icon-[ant-design--file-pdf-filled]"></span>
-			</a>
+			</IconLink>
 
-			<button
-				class="transition-transform duration-300 hover:scale-110"
-				aria-label="toggle contrast mode"
-				onclick={() => {
-					toggleTheme();
-				}}
-			>
+			<IconLink label="toggle contrast mode" onclick={toggleTheme}>
 				{#if theme === 'light'}
 					<span class="icon-[ant-design--moon-outlined]"></span>
 				{:else}
 					<span class="icon-[ant-design--sun-filled]"></span>
 				{/if}
-			</button>
+			</IconLink>
 		</div>
 	</div>
-	<!-- TODO: figure out appropriate values for sizes -->
-	<PortraitCard class="ml-auto w-4/5" />
+	<PortraitCard class="ml-auto w-3/5" />
 </div>
-
-<!-- TODO: add light/dark mode button (next to my name, or badges) -->
