@@ -15,7 +15,7 @@
 		target="_blank"
 		rel="external noopener noreferrer"
 		aria-label={label}
-		class="transition duration-300 hover:scale-110 hover:text-accent"
+		class="transition duration-300 hover:scale-110 hover:text-accent-2 focus-visible:scale-110"
 		{...rest}
 	>
 		{@render children()}
@@ -23,7 +23,7 @@
 {:else}
 	<button
 		aria-label={label}
-		class="transition duration-300 hover:scale-110 hover:text-accent"
+		class="transition duration-300 hover:scale-110 hover:text-accent-2 focus-visible:scale-110"
 		{...rest}
 	>
 		{@render children()}
