@@ -13,6 +13,7 @@
 	<a
 		{href}
 		target="_blank"
+		rel="external noopener noreferrer"
 		aria-label={label}
 		class="transition duration-300 hover:scale-110 hover:text-accent"
 		{...rest}
