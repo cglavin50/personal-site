@@ -24,7 +24,7 @@
 </script>
 
 <div class="mx-3xl flex justify-between px-6">
-	<div class="mx-auto mb-auto flex grow-2 flex-col gap-4 px-8 py-4 text-lg">
+	<div class="mx-auto mb-auto flex grow-2 flex-col gap-4 px-8 py-6 text-lg">
 		<!-- TODO: add accent color -->
 		<h1 class="w-full min-w-20 text-3xl font-medium tracking-tight text-accent">Hi, I'm Cooper</h1>
 		<p>
@@ -73,5 +73,5 @@
 			</IconLink>
 		</div>
 	</div>
-	<PortraitCard class="ml-auto w-3/5" />
+	<PortraitCard class="w-2/5" />
 </div>
