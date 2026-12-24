@@ -35,17 +35,17 @@
 
 		<strong class="text-accent">My Links:</strong>
 		<div class="flex gap-4">
-			<IconLink href="https://github.com/cglavin50" label="github link">
+			<IconLink href="https://github.com/cglavin50" label="GitHub">
 				<span class="icon-[ant-design--github-filled]"></span>
 			</IconLink>
 
-			<IconLink href="https://www.linkedin.com/in/cooper-glavin-5852351aa/" label="linkedin link">
+			<IconLink href="https://www.linkedin.com/in/cooper-glavin-5852351aa/" label="LinkedIn">
 				<span class="icon-[ant-design--linkedin-filled]"></span>
 			</IconLink>
 
 			<IconLink
 				href="https://cglavin50.github.io/resume/cooper_glavin_resume.pdf"
-				label="resume pdf"
+				label="Resume (PDF)"
 			>
 				<span class="icon-[ant-design--file-pdf-filled]"></span>
 			</IconLink>
