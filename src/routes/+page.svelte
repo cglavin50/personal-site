@@ -1,26 +1,6 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
 	import IconLink from '#lib/components/IconLink.svelte';
 	import PortraitCard from '#lib/components/PortraitCard.svelte';
-
-	type Theme = 'light' | 'dark';
-
-	// default to light, <head> handles flickering
-	// low risk, we aren't overriding this is just used for initial render of the icon anyways
-	let theme: Theme = $state('light');
-	onMount(() => {
-		theme = (document.documentElement.getAttribute('data-theme') as Theme) ?? 'light';
-	});
-
-	function setTheme(next: Theme) {
-		document.documentElement.setAttribute('data-theme', next);
-		localStorage.setItem('theme', next);
-		theme = next;
-	}
-
-	function toggleTheme() {
-		setTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
-	}
 </script>
 
 <div class="mx-3xl flex justify-between px-6">
@@ -68,14 +48,6 @@
 				label="resume pdf"
 			>
 				<span class="icon-[ant-design--file-pdf-filled]"></span>
-			</IconLink>
-
-			<IconLink label="toggle contrast mode" onclick={toggleTheme}>
-				{#if theme === 'light'}
-					<span class="icon-[ant-design--moon-filled]"></span>
-				{:else}
-					<span class="icon-[ant-design--sun-filled]"></span>
-				{/if}
 			</IconLink>
 		</div>
 	</div>
