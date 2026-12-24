@@ -32,8 +32,11 @@
 			I'm a software engineer at <a
 				href="https://www.citian.co/about"
 				target="_blank"
-				class="text-accent">Citian</a
-			>, building systems to help improve pedestrian accessibility and improve local infrastructure.
+				class="text-accent"
+			>
+				Citian
+			</a>, building systems to help improve pedestrian accessibility and improve local
+			infrastructure.
 		</p>
 		<p>
 			I work end-to-end: fullstack <strong>(TypeScript, Go)</strong>, infrastructure
