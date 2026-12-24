@@ -1,0 +1,14 @@
+node_modules
+build
+.svelte-kit
+.git
+.husky
+.direnv
+.vscode
+.env
+.env.*
+.DS_Store
+Dockerfile
+.dockerignore
+*.md
+!src/**/*.md
