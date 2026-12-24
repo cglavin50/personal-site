@@ -25,9 +25,9 @@
 
 <div class="mx-3xl flex justify-between px-6">
 	<!-- TODO: fix spacing to make image a little shorter  -->
-	<div class="mx-auto mb-auto flex grow-2 flex-col gap-8 px-6 text-lg">
+	<div class="mx-auto mb-auto flex grow-2 flex-col gap-4 px-8 py-4 text-lg">
 		<!-- TODO: add accent color -->
-		<h1 class="w-full min-w-20 text-3xl tracking-tight text-accent">Hi, I'm Cooper</h1>
+		<h1 class="w-full min-w-20 text-3xl font-medium tracking-tight text-accent">Hi, I'm Cooper</h1>
 		<p>
 			I'm a software engineer at <a
 				href="https://www.citian.co/about"
