@@ -24,7 +24,6 @@
 </script>
 
 <div class="mx-3xl flex justify-between px-6">
-	<!-- TODO: fix spacing to make image a little shorter  -->
 	<div class="mx-auto mb-auto flex grow-2 flex-col gap-4 px-8 py-4 text-lg">
 		<!-- TODO: add accent color -->
 		<h1 class="w-full min-w-20 text-3xl font-medium tracking-tight text-accent">Hi, I'm Cooper</h1>
@@ -67,7 +66,7 @@
 
 			<IconLink label="toggle contrast mode" onclick={toggleTheme}>
 				{#if theme === 'light'}
-					<span class="icon-[ant-design--moon-outlined]"></span>
+					<span class="icon-[ant-design--moon-filled]"></span>
 				{:else}
 					<span class="icon-[ant-design--sun-filled]"></span>
 				{/if}
